@@ -1,6 +1,8 @@
 # AccuKnox DevOps Engineer Trainee Assessment
 
-**GitHub Repository:** https://github.com/UdayBolla/accuknox-devops-assessment
+**Application URL** : https://uday-wisecow.duckdns.org
+
+**GitHub Repository** : https://github.com/UdayBolla/accuknox-devops-assessment
 
 Application URL - https://uday-wisecow.duckdns.org
 

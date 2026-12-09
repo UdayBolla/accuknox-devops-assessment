@@ -1,0 +1,8 @@
+
+# Project developed on Windows 11
+# Use LF line endings for Linux compatibility
+
+*.sh text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+Dockerfile text eol=lf
