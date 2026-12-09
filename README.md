@@ -79,7 +79,7 @@ Checks an application URL using curl, reads its HTTP status code and reports whe
 ```bash
 bash problem-2-linux-scripts/system-health.sh
 
-bash problem-2-linux-scripts/application-health.sh http://localhost:4499
+bash problem-2-linux-scripts/application-health.sh https://uday-wisecow.duckdns.org
 ```
 
 ## Original Application Attribution
