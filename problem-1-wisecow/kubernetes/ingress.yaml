@@ -10,7 +10,7 @@ spec:
         - uday-wisecow
       secretName: wisecow-tls
   rules:
-    - host: uday-wisecow
+    - host: uday-wisecow.duckdns.org
       http:
         paths:
           - path: /
