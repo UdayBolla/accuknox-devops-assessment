@@ -2,6 +2,8 @@
 
 **GitHub Repository:** https://github.com/UdayBolla/accuknox-devops-assessment
 
+Application URL - https://uday-wisecow.duckdns.org
+
 This repository contains solutions for both practical assessment problems.
 
 # Problem 1 – Wisecow Containerization and Kubernetes Deployment
