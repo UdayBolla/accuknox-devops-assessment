@@ -48,6 +48,9 @@ jobs:
 
     runs-on: [self-hosted, linux, x64, wisecow-k3s]
 
+    env:
+      KUBECONFIG: /home/ubuntu/.kube/config
+
     steps:
 
       - name: Checkout source code
